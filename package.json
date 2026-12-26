@@ -1,0 +1,12 @@
+{
+  "name": "oddbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scan": "node --experimental-strip-types src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
